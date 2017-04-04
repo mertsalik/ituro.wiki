@@ -5,7 +5,7 @@ Getting Started
 
 ```sh
 # clone it
-git clone https://github.com/ITURO/ituro.git
+git clone https://github.com/mertsalik/ituro.git
 
 # go to project folder
 cd ~/somewhere/over/the/rainbow/ituro
