@@ -26,6 +26,9 @@ python ituro/manage.py migrate
 # create superuser
 python ituro/manage.py createsuperuser
 
+# prepare localized messages
+python ituro/manage.py compilemessages
+
 # run development server
 python ituro/manage.py runserver 0.0.0.0:8000
 
